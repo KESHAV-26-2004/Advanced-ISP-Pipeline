@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# Ignore ALL data by default
+# -----------------------------------
+Core/data/*
+
+# -----------------------------------
+# ALLOW only selected folders
+# -----------------------------------
+!Core/data/core/
+!Core/data/core/**
+
+!Core/data/calibration/
+!Core/data/calibration/**
+
+!Core/data/phone_jpg/
+!Core/data/phone_jpg/**
+
+!Core/data/phone_raw/
+!Core/data/phone_raw/**
+
+!Core/data/whitescreen/
+!Core/data/whitescreen/**
+
+# -----------------------------------
+# Ignore root scripts
+# -----------------------------------
+/Final.py
