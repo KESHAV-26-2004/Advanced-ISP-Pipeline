@@ -70,30 +70,6 @@ DSLR RAW images were sourced from the **MIT-Adobe FiveK Dataset**:
 <img src="Core/docs/pipeline_diagram.png" width="600">
 </p>
 
-```text
-RAW Sensor Image
-↓
-Black Level Correction
-↓
-Dead Pixel Correction
-↓
-Lens Shading Correction
-↓
-Demosaicing
-↓
-White Balance
-↓
-CCM
-↓
-Exposure
-↓
-Gamma
-↓
-Adaptive Rendering
-↓
-Final RGB Image
-```
-
 ---
 
 # ✨ Core Features
@@ -224,7 +200,7 @@ Final aesthetic stage:
 ## 📸 DSLR Pipeline Output
 
 <p align="center">
-<img src="docs/Dslr.png" width="1000">
+<img src="Core/docs/Dslr.png" width="1000">
 </p>
 
 ---
@@ -232,7 +208,7 @@ Final aesthetic stage:
 ## 📱 Samsung S24 Ultra RAW Pipeline
 
 <p align="center">
-<img src="docs/S24.png" width="1000">
+<img src="Core/docs/S24.png" width="1000">
 </p>
 
 ---
